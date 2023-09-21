@@ -1,0 +1,1792 @@
+{
+  "2027-01-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru 2027 Masehi"]
+  },
+  "2027-01-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Amal Bakti Kementerian Agama"]
+  },
+  "2027-01-05": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Isra Mikraj Nabi Muhammad SAW 1448 H"]
+  },
+  "2027-01-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gerakan Satu Juta Pohon"]
+  },
+  "2027-01-15": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Desa", "Hari Dharma Samudera"]
+  },
+  "2027-01-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Internasional"]
+  },
+  "2027-01-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gizi Nasional"]
+  },
+  "2027-02-04": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kanker Sedunia"]
+  },
+  "2027-02-05": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Tahun Baru Imlek 2578 Kongzili"]
+  },
+  "2027-02-06": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru Imlek 2578 Kongzili"]
+  },
+  "2027-02-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Awal Ramadan 1448 H (perkiraan)"]
+  },
+  "2027-02-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pers Nasional"]
+  },
+  "2027-02-21": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bahasa Ibu Internasional", "Hari Peduli Sampah Nasional"]
+  },
+  "2027-03-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Penegakan Kedaulatan Negara"]
+  },
+  "2027-03-08": {
+    "description": ["Hari libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Hari Suci Nyepi (Tahun Baru Saka 1949)", "Hari Perempuan Internasional"]
+  },
+  "2027-03-09": {
+    "description": ["Cuti bersama", "Perayaan"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Idul Fitri 1448 H", "Hari Musik Nasional"]
+  },
+  "2027-03-10": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1448 H (1 Syawal)"]
+  },
+  "2027-03-11": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1448 H (2 Syawal)"]
+  },
+  "2027-03-12": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Idul Fitri 1448 H"]
+  },
+  "2027-03-15": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Idul Fitri 1448 H"]
+  },
+  "2027-03-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hutan Internasional"]
+  },
+  "2027-03-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Air Sedunia"]
+  },
+  "2027-03-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tuberkulosis Sedunia"]
+  },
+  "2027-03-25": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Wafat Yesus Kristus"]
+  },
+  "2027-03-26": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Wafat Yesus Kristus"]
+  },
+  "2027-03-28": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Kebangkitan Yesus Kristus (Paskah)"]
+  },
+  "2027-03-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Film Nasional"]
+  },
+  "2027-04-07": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Sedunia"]
+  },
+  "2027-04-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kartini"]
+  },
+  "2027-04-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bumi"]
+  },
+  "2027-04-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Buku dan Hak Cipta Sedunia"]
+  },
+  "2027-04-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Otonomi Daerah"]
+  },
+  "2027-05-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Buruh Internasional"]
+  },
+  "2027-05-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Nasional"]
+  },
+  "2027-05-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebebasan Pers Sedunia"]
+  },
+  "2027-05-06": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Kenaikan Yesus Kristus"]
+  },
+  "2027-05-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Palang Merah dan Bulan Sabit Merah Sedunia"]
+  },
+  "2027-05-15": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Internasional"]
+  },
+  "2027-05-17": {
+    "description": ["Hari libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Idul Adha 1448 H", "Hari Buku Nasional"]
+  },
+  "2027-05-18": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Idul Adha 1448 H"]
+  },
+  "2027-05-19": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Hari Raya Waisak 2571 BE"]
+  },
+  "2027-05-20": {
+    "description": ["Hari libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Hari Raya Waisak 2571 BE", "Hari Kebangkitan Nasional"]
+  },
+  "2027-05-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Reformasi"]
+  },
+  "2027-05-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lanjut Usia Nasional"]
+  },
+  "2027-05-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tanpa Tembakau Sedunia"]
+  },
+  "2027-06-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Lahir Pancasila"]
+  },
+  "2027-06-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lingkungan Hidup Sedunia"]
+  },
+  "2027-06-06": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru Islam 1449 H"]
+  },
+  "2027-06-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Laut Sedunia"]
+  },
+  "2027-06-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Donor Darah Sedunia"]
+  },
+  "2027-06-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anti Narkotika Internasional"]
+  },
+  "2027-06-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Nasional"]
+  },
+  "2027-07-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bhayangkara"]
+  },
+  "2027-07-12": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Koperasi Indonesia"]
+  },
+  "2027-07-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Nasional"]
+  },
+  "2027-07-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Persahabatan Internasional"]
+  },
+  "2027-08-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Veteran Nasional"]
+  },
+  "2027-08-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pramuka"]
+  },
+  "2027-08-15": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Maulid Nabi Muhammad SAW"]
+  },
+  "2027-08-17": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Proklamasi Kemerdekaan RI"]
+  },
+  "2027-08-18": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Konstitusi Republik Indonesia"]
+  },
+  "2027-09-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Aksara Internasional"]
+  },
+  "2027-09-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Olahraga Nasional"]
+  },
+  "2027-09-11": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Radio Nasional"]
+  },
+  "2027-09-17": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perhubungan Nasional"]
+  },
+  "2027-09-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perdamaian Internasional"]
+  },
+  "2027-09-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tani Nasional"]
+  },
+  "2027-09-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Statistik Nasional"]
+  },
+  "2027-09-27": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pariwisata Dunia"]
+  },
+  "2027-10-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesaktian Pancasila"]
+  },
+  "2027-10-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Batik Nasional"]
+  },
+  "2027-10-05": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun TNI", "Hari Guru Sedunia"]
+  },
+  "2027-10-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Mental Sedunia"]
+  },
+  "2027-10-16": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pangan Sedunia"]
+  },
+  "2027-10-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Santri Nasional"]
+  },
+  "2027-10-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perserikatan Bangsa-Bangsa"]
+  },
+  "2027-10-28": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Sumpah Pemuda"]
+  },
+  "2027-10-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Oeang Republik Indonesia"]
+  },
+  "2027-11-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pahlawan"]
+  },
+  "2027-11-12": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ayah Nasional", "Hari Kesehatan Nasional"]
+  },
+  "2027-11-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Sedunia"]
+  },
+  "2027-11-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Guru Nasional"]
+  },
+  "2027-11-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun KORPRI"]
+  },
+  "2027-12-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari AIDS Sedunia"]
+  },
+  "2027-12-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Disabilitas Internasional"]
+  },
+  "2027-12-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Relawan Internasional"]
+  },
+  "2027-12-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Antikorupsi Sedunia"]
+  },
+  "2027-12-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hak Asasi Manusia"]
+  },
+  "2027-12-13": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Nusantara"]
+  },
+  "2027-12-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesetiakawanan Sosial Nasional"]
+  },
+  "2027-12-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ibu"]
+  },
+  "2027-12-24": {
+    "description": ["Cuti bersama"],
+    "holiday": true,
+    "summary": ["Cuti Bersama Natal"]
+  },
+  "2027-12-25": {
+    "description": ["Hari libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Hari Raya Natal", "Isra Mikraj Nabi Muhammad SAW 1449 H (perkiraan)"]
+  },
+  "2027-12-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Malam Tahun Baru"]
+  },
+  "2028-01-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru 2028 Masehi"]
+  },
+  "2028-01-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Amal Bakti Kementerian Agama"]
+  },
+  "2028-01-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gerakan Satu Juta Pohon"]
+  },
+  "2028-01-15": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Desa", "Hari Dharma Samudera"]
+  },
+  "2028-01-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Internasional"]
+  },
+  "2028-01-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gizi Nasional"]
+  },
+  "2028-01-26": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru Imlek 2579 Kongzili (perkiraan)"]
+  },
+  "2028-01-28": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Awal Ramadan 1449 H (perkiraan)"]
+  },
+  "2028-02-04": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kanker Sedunia"]
+  },
+  "2028-02-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pers Nasional"]
+  },
+  "2028-02-21": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bahasa Ibu Internasional", "Hari Peduli Sampah Nasional"]
+  },
+  "2028-02-27": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1449 H (1 Syawal) (perkiraan)"]
+  },
+  "2028-02-28": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1449 H (2 Syawal) (perkiraan)"]
+  },
+  "2028-03-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Penegakan Kedaulatan Negara"]
+  },
+  "2028-03-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perempuan Internasional"]
+  },
+  "2028-03-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Musik Nasional"]
+  },
+  "2028-03-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hutan Internasional"]
+  },
+  "2028-03-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Air Sedunia"]
+  },
+  "2028-03-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tuberkulosis Sedunia"]
+  },
+  "2028-03-26": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Suci Nyepi (Tahun Baru Saka 1950) (perkiraan)"]
+  },
+  "2028-03-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Film Nasional"]
+  },
+  "2028-04-07": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Sedunia"]
+  },
+  "2028-04-14": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Wafat Yesus Kristus"]
+  },
+  "2028-04-16": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Kebangkitan Yesus Kristus (Paskah)"]
+  },
+  "2028-04-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kartini"]
+  },
+  "2028-04-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bumi"]
+  },
+  "2028-04-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Buku dan Hak Cipta Sedunia"]
+  },
+  "2028-04-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Otonomi Daerah"]
+  },
+  "2028-05-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Buruh Internasional"]
+  },
+  "2028-05-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Nasional"]
+  },
+  "2028-05-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebebasan Pers Sedunia"]
+  },
+  "2028-05-05": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Adha 1449 H (perkiraan)"]
+  },
+  "2028-05-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Palang Merah dan Bulan Sabit Merah Sedunia"]
+  },
+  "2028-05-09": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Raya Waisak 2572 BE (perkiraan)"]
+  },
+  "2028-05-15": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Internasional"]
+  },
+  "2028-05-17": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Buku Nasional"]
+  },
+  "2028-05-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebangkitan Nasional"]
+  },
+  "2028-05-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Reformasi"]
+  },
+  "2028-05-25": {
+    "description": ["Hari libur nasional", "Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Kenaikan Yesus Kristus", "Tahun Baru Islam 1450 H (perkiraan)"]
+  },
+  "2028-05-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lanjut Usia Nasional"]
+  },
+  "2028-05-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tanpa Tembakau Sedunia"]
+  },
+  "2028-06-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Lahir Pancasila"]
+  },
+  "2028-06-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lingkungan Hidup Sedunia"]
+  },
+  "2028-06-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Laut Sedunia"]
+  },
+  "2028-06-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Donor Darah Sedunia"]
+  },
+  "2028-06-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anti Narkotika Internasional"]
+  },
+  "2028-06-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Nasional"]
+  },
+  "2028-07-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bhayangkara"]
+  },
+  "2028-07-12": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Koperasi Indonesia"]
+  },
+  "2028-07-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Nasional"]
+  },
+  "2028-07-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Persahabatan Internasional"]
+  },
+  "2028-08-03": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Maulid Nabi Muhammad SAW (perkiraan)"]
+  },
+  "2028-08-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Veteran Nasional"]
+  },
+  "2028-08-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pramuka"]
+  },
+  "2028-08-17": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Proklamasi Kemerdekaan RI"]
+  },
+  "2028-08-18": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Konstitusi Republik Indonesia"]
+  },
+  "2028-09-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Aksara Internasional"]
+  },
+  "2028-09-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Olahraga Nasional"]
+  },
+  "2028-09-11": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Radio Nasional"]
+  },
+  "2028-09-17": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perhubungan Nasional"]
+  },
+  "2028-09-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perdamaian Internasional"]
+  },
+  "2028-09-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tani Nasional"]
+  },
+  "2028-09-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Statistik Nasional"]
+  },
+  "2028-09-27": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pariwisata Dunia"]
+  },
+  "2028-10-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesaktian Pancasila"]
+  },
+  "2028-10-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Batik Nasional"]
+  },
+  "2028-10-05": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun TNI", "Hari Guru Sedunia"]
+  },
+  "2028-10-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Mental Sedunia"]
+  },
+  "2028-10-16": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pangan Sedunia"]
+  },
+  "2028-10-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Santri Nasional"]
+  },
+  "2028-10-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perserikatan Bangsa-Bangsa"]
+  },
+  "2028-10-28": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Sumpah Pemuda"]
+  },
+  "2028-10-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Oeang Republik Indonesia"]
+  },
+  "2028-11-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pahlawan"]
+  },
+  "2028-11-12": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ayah Nasional", "Hari Kesehatan Nasional"]
+  },
+  "2028-11-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Sedunia"]
+  },
+  "2028-11-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Guru Nasional"]
+  },
+  "2028-11-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun KORPRI"]
+  },
+  "2028-12-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari AIDS Sedunia"]
+  },
+  "2028-12-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Disabilitas Internasional"]
+  },
+  "2028-12-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Relawan Internasional"]
+  },
+  "2028-12-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Antikorupsi Sedunia"]
+  },
+  "2028-12-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hak Asasi Manusia"]
+  },
+  "2028-12-13": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Nusantara"]
+  },
+  "2028-12-14": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Isra Mikraj Nabi Muhammad SAW 1450 H (perkiraan)"]
+  },
+  "2028-12-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesetiakawanan Sosial Nasional"]
+  },
+  "2028-12-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ibu"]
+  },
+  "2028-12-25": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Raya Natal"]
+  },
+  "2028-12-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Malam Tahun Baru"]
+  },
+  "2029-01-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru 2029 Masehi"]
+  },
+  "2029-01-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Amal Bakti Kementerian Agama"]
+  },
+  "2029-01-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gerakan Satu Juta Pohon"]
+  },
+  "2029-01-15": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Desa", "Hari Dharma Samudera"]
+  },
+  "2029-01-16": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Awal Ramadan 1450 H (perkiraan)"]
+  },
+  "2029-01-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Internasional"]
+  },
+  "2029-01-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gizi Nasional"]
+  },
+  "2029-02-04": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kanker Sedunia"]
+  },
+  "2029-02-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pers Nasional"]
+  },
+  "2029-02-13": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru Imlek 2580 Kongzili (perkiraan)"]
+  },
+  "2029-02-15": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1450 H (1 Syawal) (perkiraan)"]
+  },
+  "2029-02-16": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1450 H (2 Syawal) (perkiraan)"]
+  },
+  "2029-02-21": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bahasa Ibu Internasional", "Hari Peduli Sampah Nasional"]
+  },
+  "2029-03-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Penegakan Kedaulatan Negara"]
+  },
+  "2029-03-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perempuan Internasional"]
+  },
+  "2029-03-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Musik Nasional"]
+  },
+  "2029-03-15": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Suci Nyepi (Tahun Baru Saka 1951) (perkiraan)"]
+  },
+  "2029-03-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hutan Internasional"]
+  },
+  "2029-03-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Air Sedunia"]
+  },
+  "2029-03-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tuberkulosis Sedunia"]
+  },
+  "2029-03-30": {
+    "description": ["Hari libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Wafat Yesus Kristus", "Hari Film Nasional"]
+  },
+  "2029-04-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Kebangkitan Yesus Kristus (Paskah)"]
+  },
+  "2029-04-07": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Sedunia"]
+  },
+  "2029-04-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kartini"]
+  },
+  "2029-04-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bumi"]
+  },
+  "2029-04-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Buku dan Hak Cipta Sedunia"]
+  },
+  "2029-04-24": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Adha 1450 H (perkiraan)"]
+  },
+  "2029-04-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Otonomi Daerah"]
+  },
+  "2029-05-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Buruh Internasional"]
+  },
+  "2029-05-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Nasional"]
+  },
+  "2029-05-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebebasan Pers Sedunia"]
+  },
+  "2029-05-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Palang Merah dan Bulan Sabit Merah Sedunia"]
+  },
+  "2029-05-10": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Kenaikan Yesus Kristus"]
+  },
+  "2029-05-15": {
+    "description": ["Perkiraan libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Tahun Baru Islam 1451 H (perkiraan)", "Hari Keluarga Internasional"]
+  },
+  "2029-05-17": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Buku Nasional"]
+  },
+  "2029-05-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebangkitan Nasional"]
+  },
+  "2029-05-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Reformasi"]
+  },
+  "2029-05-28": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Raya Waisak 2573 BE (perkiraan)"]
+  },
+  "2029-05-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lanjut Usia Nasional"]
+  },
+  "2029-05-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tanpa Tembakau Sedunia"]
+  },
+  "2029-06-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Lahir Pancasila"]
+  },
+  "2029-06-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lingkungan Hidup Sedunia"]
+  },
+  "2029-06-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Laut Sedunia"]
+  },
+  "2029-06-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Donor Darah Sedunia"]
+  },
+  "2029-06-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anti Narkotika Internasional"]
+  },
+  "2029-06-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Nasional"]
+  },
+  "2029-07-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bhayangkara"]
+  },
+  "2029-07-12": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Koperasi Indonesia"]
+  },
+  "2029-07-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Nasional"]
+  },
+  "2029-07-24": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Maulid Nabi Muhammad SAW (perkiraan)"]
+  },
+  "2029-07-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Persahabatan Internasional"]
+  },
+  "2029-08-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Veteran Nasional"]
+  },
+  "2029-08-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pramuka"]
+  },
+  "2029-08-17": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Proklamasi Kemerdekaan RI"]
+  },
+  "2029-08-18": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Konstitusi Republik Indonesia"]
+  },
+  "2029-09-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Aksara Internasional"]
+  },
+  "2029-09-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Olahraga Nasional"]
+  },
+  "2029-09-11": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Radio Nasional"]
+  },
+  "2029-09-17": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perhubungan Nasional"]
+  },
+  "2029-09-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perdamaian Internasional"]
+  },
+  "2029-09-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tani Nasional"]
+  },
+  "2029-09-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Statistik Nasional"]
+  },
+  "2029-09-27": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pariwisata Dunia"]
+  },
+  "2029-10-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesaktian Pancasila"]
+  },
+  "2029-10-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Batik Nasional"]
+  },
+  "2029-10-05": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun TNI", "Hari Guru Sedunia"]
+  },
+  "2029-10-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Mental Sedunia"]
+  },
+  "2029-10-16": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pangan Sedunia"]
+  },
+  "2029-10-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Santri Nasional"]
+  },
+  "2029-10-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perserikatan Bangsa-Bangsa"]
+  },
+  "2029-10-28": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Sumpah Pemuda"]
+  },
+  "2029-10-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Oeang Republik Indonesia"]
+  },
+  "2029-11-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pahlawan"]
+  },
+  "2029-11-12": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ayah Nasional", "Hari Kesehatan Nasional"]
+  },
+  "2029-11-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Sedunia"]
+  },
+  "2029-11-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Guru Nasional"]
+  },
+  "2029-11-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun KORPRI"]
+  },
+  "2029-12-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari AIDS Sedunia"]
+  },
+  "2029-12-03": {
+    "description": ["Perkiraan libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Isra Mikraj Nabi Muhammad SAW 1451 H (perkiraan)", "Hari Disabilitas Internasional"]
+  },
+  "2029-12-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Relawan Internasional"]
+  },
+  "2029-12-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Antikorupsi Sedunia"]
+  },
+  "2029-12-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hak Asasi Manusia"]
+  },
+  "2029-12-13": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Nusantara"]
+  },
+  "2029-12-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesetiakawanan Sosial Nasional"]
+  },
+  "2029-12-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ibu"]
+  },
+  "2029-12-25": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Raya Natal"]
+  },
+  "2029-12-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Malam Tahun Baru"]
+  },
+  "2030-01-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru 2030 Masehi"]
+  },
+  "2030-01-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Amal Bakti Kementerian Agama"]
+  },
+  "2030-01-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Awal Ramadan 1451 H (perkiraan)"]
+  },
+  "2030-01-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gerakan Satu Juta Pohon"]
+  },
+  "2030-01-15": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Desa", "Hari Dharma Samudera"]
+  },
+  "2030-01-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Internasional"]
+  },
+  "2030-01-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Gizi Nasional"]
+  },
+  "2030-02-02": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru Imlek 2581 Kongzili (perkiraan)"]
+  },
+  "2030-02-04": {
+    "description": ["Perkiraan libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1451 H (1 Syawal) (perkiraan)", "Hari Kanker Sedunia"]
+  },
+  "2030-02-05": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Fitri 1451 H (2 Syawal) (perkiraan)"]
+  },
+  "2030-02-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pers Nasional"]
+  },
+  "2030-02-21": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bahasa Ibu Internasional", "Hari Peduli Sampah Nasional"]
+  },
+  "2030-03-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Penegakan Kedaulatan Negara"]
+  },
+  "2030-03-05": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Suci Nyepi (Tahun Baru Saka 1952) (perkiraan)"]
+  },
+  "2030-03-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perempuan Internasional"]
+  },
+  "2030-03-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Musik Nasional"]
+  },
+  "2030-03-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hutan Internasional"]
+  },
+  "2030-03-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Air Sedunia"]
+  },
+  "2030-03-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tuberkulosis Sedunia"]
+  },
+  "2030-03-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Film Nasional"]
+  },
+  "2030-04-07": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Sedunia"]
+  },
+  "2030-04-13": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Idul Adha 1451 H (perkiraan)"]
+  },
+  "2030-04-19": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Wafat Yesus Kristus"]
+  },
+  "2030-04-21": {
+    "description": ["Hari libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Hari Kebangkitan Yesus Kristus (Paskah)", "Hari Kartini"]
+  },
+  "2030-04-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bumi"]
+  },
+  "2030-04-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Buku dan Hak Cipta Sedunia"]
+  },
+  "2030-04-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Otonomi Daerah"]
+  },
+  "2030-05-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Buruh Internasional"]
+  },
+  "2030-05-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pendidikan Nasional"]
+  },
+  "2030-05-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebebasan Pers Sedunia"]
+  },
+  "2030-05-04": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Tahun Baru Islam 1452 H (perkiraan)"]
+  },
+  "2030-05-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Palang Merah dan Bulan Sabit Merah Sedunia"]
+  },
+  "2030-05-15": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Internasional"]
+  },
+  "2030-05-17": {
+    "description": ["Perkiraan libur nasional", "Perayaan"],
+    "holiday": true,
+    "summary": ["Hari Raya Waisak 2574 BE (perkiraan)", "Hari Buku Nasional"]
+  },
+  "2030-05-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kebangkitan Nasional"]
+  },
+  "2030-05-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Reformasi"]
+  },
+  "2030-05-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lanjut Usia Nasional"]
+  },
+  "2030-05-30": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Kenaikan Yesus Kristus"]
+  },
+  "2030-05-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tanpa Tembakau Sedunia"]
+  },
+  "2030-06-01": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Lahir Pancasila"]
+  },
+  "2030-06-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Lingkungan Hidup Sedunia"]
+  },
+  "2030-06-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Laut Sedunia"]
+  },
+  "2030-06-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Donor Darah Sedunia"]
+  },
+  "2030-06-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anti Narkotika Internasional"]
+  },
+  "2030-06-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Keluarga Nasional"]
+  },
+  "2030-07-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Bhayangkara"]
+  },
+  "2030-07-12": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Koperasi Indonesia"]
+  },
+  "2030-07-13": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Maulid Nabi Muhammad SAW (perkiraan)"]
+  },
+  "2030-07-23": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Nasional"]
+  },
+  "2030-07-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Persahabatan Internasional"]
+  },
+  "2030-08-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Veteran Nasional"]
+  },
+  "2030-08-14": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pramuka"]
+  },
+  "2030-08-17": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Proklamasi Kemerdekaan RI"]
+  },
+  "2030-08-18": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Konstitusi Republik Indonesia"]
+  },
+  "2030-09-08": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Aksara Internasional"]
+  },
+  "2030-09-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Olahraga Nasional"]
+  },
+  "2030-09-11": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Radio Nasional"]
+  },
+  "2030-09-17": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perhubungan Nasional"]
+  },
+  "2030-09-21": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perdamaian Internasional"]
+  },
+  "2030-09-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Tani Nasional"]
+  },
+  "2030-09-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Statistik Nasional"]
+  },
+  "2030-09-27": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pariwisata Dunia"]
+  },
+  "2030-10-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesaktian Pancasila"]
+  },
+  "2030-10-02": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Batik Nasional"]
+  },
+  "2030-10-05": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun TNI", "Hari Guru Sedunia"]
+  },
+  "2030-10-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesehatan Mental Sedunia"]
+  },
+  "2030-10-16": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pangan Sedunia"]
+  },
+  "2030-10-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Santri Nasional"]
+  },
+  "2030-10-24": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Perserikatan Bangsa-Bangsa"]
+  },
+  "2030-10-28": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Sumpah Pemuda"]
+  },
+  "2030-10-30": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Oeang Republik Indonesia"]
+  },
+  "2030-11-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Pahlawan"]
+  },
+  "2030-11-12": {
+    "description": ["Perayaan", "Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ayah Nasional", "Hari Kesehatan Nasional"]
+  },
+  "2030-11-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Anak Sedunia"]
+  },
+  "2030-11-23": {
+    "description": ["Perkiraan libur nasional"],
+    "holiday": true,
+    "summary": ["Isra Mikraj Nabi Muhammad SAW 1452 H (perkiraan)"]
+  },
+  "2030-11-25": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Guru Nasional"]
+  },
+  "2030-11-29": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ulang Tahun KORPRI"]
+  },
+  "2030-12-01": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari AIDS Sedunia"]
+  },
+  "2030-12-03": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Disabilitas Internasional"]
+  },
+  "2030-12-05": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Relawan Internasional"]
+  },
+  "2030-12-09": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Antikorupsi Sedunia"]
+  },
+  "2030-12-10": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Hak Asasi Manusia"]
+  },
+  "2030-12-13": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Nusantara"]
+  },
+  "2030-12-20": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Kesetiakawanan Sosial Nasional"]
+  },
+  "2030-12-22": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Hari Ibu"]
+  },
+  "2030-12-25": {
+    "description": ["Hari libur nasional"],
+    "holiday": true,
+    "summary": ["Hari Raya Natal"]
+  },
+  "2030-12-26": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Awal Ramadan 1452 H (perkiraan)"]
+  },
+  "2030-12-31": {
+    "description": ["Perayaan"],
+    "holiday": false,
+    "summary": ["Malam Tahun Baru"]
+  }
+}
